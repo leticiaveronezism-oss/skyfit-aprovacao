@@ -1,0 +1,35 @@
+[
+ {
+  "unidade": "vicente",
+  "slug": "em-apenas-1-hora",
+  "titulo": "Artes para aprovação",
+  "data": "15 de dezembro",
+  "iso": "2026-12-15",
+  "posts": [
+   "Em apenas 1 hora"
+  ],
+  "capa": "vicente/em-apenas-1-hora/img/1-1.jpg"
+ },
+ {
+  "unidade": "serrana",
+  "slug": "em-apenas-1-hora",
+  "titulo": "Artes para aprovação",
+  "data": "15 de dezembro",
+  "iso": "2026-12-15",
+  "posts": [
+   "Em apenas 1 hora"
+  ],
+  "capa": "serrana/em-apenas-1-hora/img/1-1.jpg"
+ },
+ {
+  "unidade": "ibitinga",
+  "slug": "em-apenas-1-hora",
+  "titulo": "Artes para aprovação",
+  "data": "15 de dezembro",
+  "iso": "2026-12-15",
+  "posts": [
+   "Em apenas 1 hora"
+  ],
+  "capa": "ibitinga/em-apenas-1-hora/img/1-1.jpg"
+ }
+]

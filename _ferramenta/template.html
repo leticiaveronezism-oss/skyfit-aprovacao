@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>__TITLE__</title>
+<title>__CLIENTE__ · __TITLE__</title>
 <meta property="og:title" content="__TITLE__">
 <meta property="og:description" content="Artes para aprovação">
 <meta property="og:image" content="__OGIMG__">
 <meta name="theme-color" content="#0D2B61">
 <style>
-@font-face{font-family:"Exo 2";src:url(../assets/exo2-600.ttf) format("truetype");font-weight:400 700;font-display:swap}
-@font-face{font-family:"Exo 2";src:url(../assets/exo2-800.ttf) format("truetype");font-weight:800 900;font-display:swap}
+@font-face{font-family:"Exo 2";src:url(__A__exo2-600.ttf) format("truetype");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Exo 2";src:url(__A__exo2-800.ttf) format("truetype");font-weight:800 900;font-display:swap}
 :root{--navy:#0D2B61;--navy2:#0A2250;--red:#BB1C40;--ink:#14213D;--mut:#6B7690;--line:#E3E7EF;--bg:#F3F5F9;--ok:#1E8E5A}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Exo 2",system-ui,sans-serif;font-weight:600}
@@ -19,6 +19,7 @@ header{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color
 header img{height:30px;display:block;margin:0 auto 18px}
 header .k{font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.7}
 header h1{font-weight:800;font-size:24px;line-height:1.15;margin:6px 0 8px}
+header .dt{font-size:13px;opacity:.65;margin:-2px 0 14px}
 header p{margin:0;font-size:14px;opacity:.85;line-height:1.45;max-width:420px;margin:0 auto}
 main{max-width:470px;margin:-16px auto 0;padding:0 12px 180px}
 .post{background:#fff;border-radius:16px;box-shadow:0 2px 14px rgba(13,43,97,.08);margin:0 0 18px;overflow:hidden}
@@ -30,7 +31,7 @@ main{max-width:470px;margin:-16px auto 0;padding:0 12px 180px}
 .badge.ok{background:#E3F4EC;color:var(--ok)}.badge.adj{background:#FBE7EC;color:var(--red)}
 .ig{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ighead{display:flex;align-items:center;gap:9px;padding:9px 12px;font-size:13.5px;font-weight:700;font-family:system-ui,sans-serif}
-.av{width:30px;height:30px;border-radius:50%;background:var(--navy) url(../assets/logo-skyfit.png) center/78% no-repeat;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d6249f}
+.av{width:30px;height:30px;border-radius:50%;background:var(--navy) url(__A__logo-skyfit.png) center/78% no-repeat;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d6249f}
 .frame{position:relative;background:#000;overflow:hidden}
 .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
@@ -75,9 +76,10 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:6px 0 20px}
 </head>
 <body>
 <header>
-  <img src="../assets/logo-skyfit.png" alt="SkyFit">
+  <img src="__A__logo-skyfit.png" alt="SkyFit">
   <div class="k">__CLIENTE__</div>
   <h1>__TITLE__</h1>
+  <div class="dt">__DATA_ENVIO__</div>
   <p>Arraste para o lado para ver cada arte. Toque em <b>Aprovar</b> ou em <b>Pedir ajuste</b> e, no fim, envie sua resposta pelo WhatsApp.</p>
 </header>
 <main id="list"></main>
